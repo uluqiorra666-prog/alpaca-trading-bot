@@ -1,29 +1,24 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T03:35:07.523633+00:00",
+  "last_updated": "2026-12-01T03:30:13.942943+00:00",
   "account": {
     "equity_at_open": null
   },
   "session": {
-    "date": "2026-11-27",
-    "run_count_today": 2,
-    "gemini_failures_today": 0,
+    "date": "2026-11-30",
+    "run_count_today": 1,
+    "gemini_failures_today": 1,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2026-11-28T03:35:07.523623+00:00",
-    "watchlist_built_date": "2026-11-27"
+    "last_run": "2026-12-01T03:30:13.942930+00:00",
+    "watchlist_built_date": "2026-11-30"
   },
   "position": null,
   "daily_stats": {
     "realized_pl": 0.0,
     "history": [
-      {
-        "date": "2026-10-16",
-        "realized_pl": 0.0,
-        "trades": 0
-      },
       {
         "date": "2026-10-19",
         "realized_pl": 0.0,
@@ -168,12 +163,16 @@
         "date": "2026-11-26",
         "realized_pl": 0.0,
         "trades": 0
+      },
+      {
+        "date": "2026-11-27",
+        "realized_pl": 0.0,
+        "trades": 0
       }
     ]
   },
   "watchlist": {
     "symbols": [
-      "NVDA",
       "BITO",
       "SOXL",
       "TSLL",
@@ -183,58 +182,59 @@
       "AMD",
       "CLSK",
       "NVDL",
-      "HOOD",
-      "MSTR"
+      "BITX",
+      "FNGU",
+      "TECL"
     ],
     "blacklisted": [],
     "performance": {
-      "NVDA": {
-        "atr_pct": 0.1015,
-        "avg_vol": 15132286
-      },
       "BITO": {
-        "atr_pct": 0.0725,
-        "avg_vol": 6542501
+        "atr_pct": 0.0759,
+        "avg_vol": 6195009
       },
       "SOXL": {
-        "atr_pct": 0.283,
-        "avg_vol": 4631347
+        "atr_pct": 0.2492,
+        "avg_vol": 4723316
       },
       "TSLL": {
-        "atr_pct": 0.0948,
-        "avg_vol": 3457611
+        "atr_pct": 0.0871,
+        "avg_vol": 3486879
       },
       "TQQQ": {
-        "atr_pct": 0.1089,
-        "avg_vol": 2256163
+        "atr_pct": 0.1004,
+        "avg_vol": 2277990
       },
       "RIOT": {
-        "atr_pct": 0.0904,
-        "avg_vol": 1549327
+        "atr_pct": 0.0856,
+        "avg_vol": 1508028
       },
       "MARA": {
-        "atr_pct": 0.1239,
-        "avg_vol": 1344724
+        "atr_pct": 0.1187,
+        "avg_vol": 1346549
       },
       "AMD": {
-        "atr_pct": 0.118,
-        "avg_vol": 1327407
+        "atr_pct": 0.1079,
+        "avg_vol": 1256788
       },
       "CLSK": {
-        "atr_pct": 0.1379,
-        "avg_vol": 1141902
+        "atr_pct": 0.1322,
+        "avg_vol": 1183334
       },
       "NVDL": {
-        "atr_pct": 0.2265,
-        "avg_vol": 845345
+        "atr_pct": 0.2056,
+        "avg_vol": 843564
       },
-      "HOOD": {
-        "atr_pct": 0.0714,
-        "avg_vol": 699038
+      "BITX": {
+        "atr_pct": 0.1133,
+        "avg_vol": 254106
       },
-      "MSTR": {
-        "atr_pct": 0.0985,
-        "avg_vol": 639049
+      "FNGU": {
+        "atr_pct": 0.1075,
+        "avg_vol": 82215
+      },
+      "TECL": {
+        "atr_pct": 0.1329,
+        "avg_vol": 16420
       }
     }
   },
