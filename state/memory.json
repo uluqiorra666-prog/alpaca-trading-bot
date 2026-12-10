@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T23:53:59.194684+00:00",
+  "last_updated": "2026-12-10T03:53:44.812427+00:00",
   "account": {
     "equity_at_open": null
   },
   "session": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "run_count_today": 1,
-    "gemini_failures_today": 1,
+    "gemini_failures_today": 0,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2026-12-08T23:53:59.194672+00:00",
-    "watchlist_built_date": "2026-12-08"
+    "last_run": "2026-12-10T03:53:44.812418+00:00",
+    "watchlist_built_date": "2026-12-09"
   },
   "position": {
     "symbol": "MARA",
@@ -28,11 +28,6 @@
   "daily_stats": {
     "realized_pl": 0.0,
     "history": [
-      {
-        "date": "2026-10-26",
-        "realized_pl": 0.0,
-        "trades": 0
-      },
       {
         "date": "2026-10-27",
         "realized_pl": 0.0,
@@ -177,83 +172,83 @@
         "date": "2026-12-07",
         "realized_pl": 0.0,
         "trades": 0
+      },
+      {
+        "date": "2026-12-08",
+        "realized_pl": 0.0,
+        "trades": 0
       }
     ]
   },
   "watchlist": {
     "symbols": [
+      "NVDA",
       "SOXL",
       "TSLL",
       "BITO",
       "TQQQ",
-      "RIOT",
       "MARA",
+      "RIOT",
       "CLSK",
+      "MSTR",
       "AMD",
       "NVDL",
-      "COIN",
-      "BITX",
-      "FNGU"
+      "COIN"
     ],
     "blacklisted": [],
     "performance": {
+      "NVDA": {
+        "atr_pct": 0.0961,
+        "avg_vol": 9129995
+      },
       "SOXL": {
-        "atr_pct": 0.2542,
-        "avg_vol": 4705360
+        "atr_pct": 0.2271,
+        "avg_vol": 4659329
       },
       "TSLL": {
-        "atr_pct": 0.1327,
-        "avg_vol": 3207688
+        "atr_pct": 0.1472,
+        "avg_vol": 3289996
       },
       "BITO": {
-        "atr_pct": 0.1133,
-        "avg_vol": 3026010
+        "atr_pct": 0.1109,
+        "avg_vol": 2404271
       },
       "TQQQ": {
-        "atr_pct": 0.0926,
-        "avg_vol": 2329594
-      },
-      "RIOT": {
-        "atr_pct": 0.0958,
-        "avg_vol": 1453077
+        "atr_pct": 0.092,
+        "avg_vol": 2329932
       },
       "MARA": {
-        "atr_pct": 0.1392,
-        "avg_vol": 1419924
+        "atr_pct": 0.1252,
+        "avg_vol": 1636514
+      },
+      "RIOT": {
+        "atr_pct": 0.0875,
+        "avg_vol": 1405622
       },
       "CLSK": {
-        "atr_pct": 0.1407,
-        "avg_vol": 1345697
+        "atr_pct": 0.1266,
+        "avg_vol": 1328064
+      },
+      "MSTR": {
+        "atr_pct": 0.1101,
+        "avg_vol": 1022580
       },
       "AMD": {
-        "atr_pct": 0.0984,
-        "avg_vol": 1028731
+        "atr_pct": 0.092,
+        "avg_vol": 1015315
       },
       "NVDL": {
-        "atr_pct": 0.2329,
-        "avg_vol": 798190
+        "atr_pct": 0.2157,
+        "avg_vol": 795124
       },
       "COIN": {
-        "atr_pct": 0.0755,
-        "avg_vol": 371700
-      },
-      "BITX": {
-        "atr_pct": 0.1717,
-        "avg_vol": 277133
-      },
-      "FNGU": {
-        "atr_pct": 0.1007,
-        "avg_vol": 60036
+        "atr_pct": 0.0743,
+        "avg_vol": 386611
       }
     }
   },
   "gemini_memory": {
     "last_queries": [
-      {
-        "time": "2026-10-06T01:39:13.830562+00:00",
-        "label": "watchlist_add",
-        "reply": "NVDA, TSLA, PLTR"
-      },
       {
         "time": "2026-10-06T18:45:10.106740+00:00",
         "label": "periodic_update",
@@ -298,6 +293,11 @@
         "time": "2026-11-27T21:47:28.091799+00:00",
         "label": "watchlist_add",
         "reply": "NVDA, TSLA, MSTR"
+      },
+      {
+        "time": "2026-12-10T03:53:44.360616+00:00",
+        "label": "watchlist_add",
+        "reply": "MSTR, COIN, NVDA"
       }
     ],
     "market_context_summary": "Heading into the Friday afternoon session, liquidity is fragmenting as high-beta momentum across crypto and leveraged tech proxies yields to choppy, low-probability consolidation. The shrinking trading window offers insufficient runway for fresh intraday setups to overcome closing cross volatility.",
