@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "last_updated": "2026-12-11T06:21:52.741945+00:00",
+  "last_updated": "2026-12-12T06:19:20.931169+00:00",
   "account": {
     "equity_at_open": null
   },
   "session": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "run_count_today": 1,
-    "gemini_failures_today": 1,
+    "gemini_failures_today": 0,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2026-12-11T06:21:52.741939+00:00",
+    "last_run": "2026-12-12T06:19:20.931161+00:00",
     "watchlist_built_date": "2026-12-11"
   },
   "position": {
@@ -28,11 +28,6 @@
   "daily_stats": {
     "realized_pl": 0.0,
     "history": [
-      {
-        "date": "2026-10-28",
-        "realized_pl": 0.0,
-        "trades": 1
-      },
       {
         "date": "2026-10-29",
         "realized_pl": -556.2400000000005,
@@ -175,6 +170,11 @@
       },
       {
         "date": "2026-12-09",
+        "realized_pl": 0.0,
+        "trades": 0
+      },
+      {
+        "date": "2026-12-11",
         "realized_pl": 0.0,
         "trades": 0
       }
