@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "last_updated": "2026-12-12T06:19:20.931169+00:00",
+  "last_updated": "2026-12-15T10:31:23.937327+00:00",
   "account": {
     "equity_at_open": null
   },
   "session": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "run_count_today": 1,
-    "gemini_failures_today": 0,
+    "gemini_failures_today": 1,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2026-12-12T06:19:20.931161+00:00",
-    "watchlist_built_date": "2026-12-11"
+    "last_run": "2026-12-15T10:31:23.937310+00:00",
+    "watchlist_built_date": "2026-12-15"
   },
   "position": {
     "symbol": "MARA",
@@ -28,11 +28,6 @@
   "daily_stats": {
     "realized_pl": 0.0,
     "history": [
-      {
-        "date": "2026-10-29",
-        "realized_pl": -556.2400000000005,
-        "trades": 0
-      },
       {
         "date": "2026-10-30",
         "realized_pl": 0.0,
@@ -177,6 +172,11 @@
         "date": "2026-12-11",
         "realized_pl": 0.0,
         "trades": 0
+      },
+      {
+        "date": "2026-12-12",
+        "realized_pl": 0.0,
+        "trades": 0
       }
     ]
   },
@@ -184,66 +184,66 @@
     "symbols": [
       "SOXL",
       "TSLL",
-      "BITO",
       "TQQQ",
       "MARA",
-      "RIOT",
       "CLSK",
-      "AMD",
+      "RIOT",
       "NVDL",
+      "AMD",
       "COIN",
       "BITX",
-      "FNGU"
+      "FNGU",
+      "TECL"
     ],
     "blacklisted": [],
     "performance": {
       "SOXL": {
-        "atr_pct": 0.2587,
-        "avg_vol": 4433825
+        "atr_pct": 0.2126,
+        "avg_vol": 3971911
       },
       "TSLL": {
-        "atr_pct": 0.1446,
-        "avg_vol": 3245480
-      },
-      "BITO": {
-        "atr_pct": 0.0728,
-        "avg_vol": 2406454
+        "atr_pct": 0.1134,
+        "avg_vol": 3198851
       },
       "TQQQ": {
-        "atr_pct": 0.0994,
-        "avg_vol": 2324210
+        "atr_pct": 0.0813,
+        "avg_vol": 1881492
       },
       "MARA": {
-        "atr_pct": 0.1331,
-        "avg_vol": 1668249
-      },
-      "RIOT": {
-        "atr_pct": 0.0892,
-        "avg_vol": 1347565
+        "atr_pct": 0.1315,
+        "avg_vol": 1764458
       },
       "CLSK": {
-        "atr_pct": 0.1272,
-        "avg_vol": 1326401
+        "atr_pct": 0.138,
+        "avg_vol": 1290940
       },
-      "AMD": {
-        "atr_pct": 0.0911,
-        "avg_vol": 890886
+      "RIOT": {
+        "atr_pct": 0.0916,
+        "avg_vol": 1248399
       },
       "NVDL": {
-        "atr_pct": 0.233,
-        "avg_vol": 863269
+        "atr_pct": 0.1622,
+        "avg_vol": 877237
+      },
+      "AMD": {
+        "atr_pct": 0.0784,
+        "avg_vol": 735732
       },
       "COIN": {
-        "atr_pct": 0.0807,
-        "avg_vol": 392124
+        "atr_pct": 0.0781,
+        "avg_vol": 361924
       },
       "BITX": {
-        "atr_pct": 0.1778,
-        "avg_vol": 305217
+        "atr_pct": 0.1492,
+        "avg_vol": 320561
       },
       "FNGU": {
-        "atr_pct": 0.1038,
-        "avg_vol": 60406
+        "atr_pct": 0.085,
+        "avg_vol": 67428
+      },
+      "TECL": {
+        "atr_pct": 0.1456,
+        "avg_vol": 15056
       }
     }
   },
