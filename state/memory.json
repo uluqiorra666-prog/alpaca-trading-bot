@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T18:12:24.940094+00:00",
+  "last_updated": "2026-12-17T22:03:32.633435+00:00",
   "account": {
     "equity_at_open": 98933.72
   },
   "session": {
     "date": "2026-12-17",
-    "run_count_today": 1,
+    "run_count_today": 2,
     "gemini_failures_today": 2,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2026-12-17T18:12:24.940081+00:00",
+    "last_run": "2026-12-17T22:03:32.633427+00:00",
     "watchlist_built_date": "2026-12-17"
   },
   "position": null,
