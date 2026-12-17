@@ -1,38 +1,24 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T01:53:44.163140+00:00",
+  "last_updated": "2026-12-17T18:12:24.940094+00:00",
   "account": {
-    "equity_at_open": null
+    "equity_at_open": 98933.72
   },
   "session": {
-    "date": "2026-12-16",
-    "run_count_today": 3,
-    "gemini_failures_today": 1,
+    "date": "2026-12-17",
+    "run_count_today": 1,
+    "gemini_failures_today": 2,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2026-12-17T01:53:44.163131+00:00",
-    "watchlist_built_date": "2026-12-16"
+    "last_run": "2026-12-17T18:12:24.940081+00:00",
+    "watchlist_built_date": "2026-12-17"
   },
-  "position": {
-    "symbol": "MARA",
-    "qty": 16459,
-    "entry_price": 5.92,
-    "entry_time": "2026-12-03T15:33:24.313960+00:00",
-    "highest_price_since_entry": 5.92,
-    "has_trailing_stop": true,
-    "unrealized_pl_pct": 0.0,
-    "tier": 1
-  },
+  "position": null,
   "daily_stats": {
-    "realized_pl": 0.0,
+    "realized_pl": -493.7700000000041,
     "history": [
-      {
-        "date": "2026-11-02",
-        "realized_pl": 0.0,
-        "trades": 0
-      },
       {
         "date": "2026-11-03",
         "realized_pl": 0.0,
@@ -177,73 +163,78 @@
         "date": "2026-12-15",
         "realized_pl": 0.0,
         "trades": 0
+      },
+      {
+        "date": "2026-12-16",
+        "realized_pl": 0.0,
+        "trades": 0
       }
     ]
   },
   "watchlist": {
     "symbols": [
-      "SOXL",
       "TSLL",
-      "TQQQ",
+      "SOXL",
       "MARA",
       "CLSK",
       "RIOT",
       "NVDL",
-      "AMD",
-      "COIN",
       "BITX",
+      "COIN",
+      "TECL",
       "FNGU",
-      "TECL"
+      "TQQQ",
+      "NUGT"
     ],
     "blacklisted": [],
     "performance": {
-      "SOXL": {
-        "atr_pct": 0.1921,
-        "avg_vol": 3675534
-      },
       "TSLL": {
-        "atr_pct": 0.1115,
-        "avg_vol": 3180097
+        "atr_pct": 0.0974,
+        "avg_vol": 3185771
       },
-      "TQQQ": {
-        "atr_pct": 0.0805,
-        "avg_vol": 1773999
+      "SOXL": {
+        "atr_pct": 0.135,
+        "avg_vol": 3011995
       },
       "MARA": {
-        "atr_pct": 0.1311,
-        "avg_vol": 1697516
+        "atr_pct": 0.1206,
+        "avg_vol": 1744752
       },
       "CLSK": {
-        "atr_pct": 0.1279,
-        "avg_vol": 1258116
+        "atr_pct": 0.1096,
+        "avg_vol": 1226198
       },
       "RIOT": {
-        "atr_pct": 0.0872,
-        "avg_vol": 1190587
+        "atr_pct": 0.0789,
+        "avg_vol": 1110858
       },
       "NVDL": {
-        "atr_pct": 0.1551,
-        "avg_vol": 928196
-      },
-      "AMD": {
-        "atr_pct": 0.0711,
-        "avg_vol": 667858
-      },
-      "COIN": {
-        "atr_pct": 0.081,
-        "avg_vol": 369078
+        "atr_pct": 0.1125,
+        "avg_vol": 1091646
       },
       "BITX": {
-        "atr_pct": 0.1546,
-        "avg_vol": 337986
+        "atr_pct": 0.1425,
+        "avg_vol": 385729
       },
-      "FNGU": {
-        "atr_pct": 0.0859,
-        "avg_vol": 64843
+      "COIN": {
+        "atr_pct": 0.0772,
+        "avg_vol": 352575
       },
       "TECL": {
-        "atr_pct": 0.1382,
-        "avg_vol": 15472
+        "atr_pct": 0.1065,
+        "avg_vol": 19164
+      },
+      "FNGU": {
+        "atr_pct": 0.0694,
+        "avg_vol": 80041
+      },
+      "TQQQ": {
+        "atr_pct": 0.0657,
+        "avg_vol": 1580805
+      },
+      "NUGT": {
+        "atr_pct": 0.0634,
+        "avg_vol": 7376
       }
     }
   },
@@ -350,6 +341,14 @@
       "price": 5.92,
       "qty": 16459,
       "note": "tier 1"
+    },
+    {
+      "time": "2026-12-17T18:12:02.452502+00:00",
+      "symbol": "MARA",
+      "action": "SELL",
+      "price": 5.89,
+      "qty": 16459,
+      "note": "trailing stop / external close"
     }
   ]
 }
