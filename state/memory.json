@@ -1,29 +1,24 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T23:58:42.597734+00:00",
+  "last_updated": "2026-12-23T19:27:44.654261+00:00",
   "account": {
     "equity_at_open": 98933.72
   },
   "session": {
-    "date": "2026-12-22",
-    "run_count_today": 2,
-    "gemini_failures_today": 2,
+    "date": "2026-12-23",
+    "run_count_today": 1,
+    "gemini_failures_today": 1,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2026-12-22T23:58:42.597720+00:00",
-    "watchlist_built_date": "2026-12-22"
+    "last_run": "2026-12-23T19:27:44.654248+00:00",
+    "watchlist_built_date": "2026-12-23"
   },
   "position": null,
   "daily_stats": {
     "realized_pl": 0.0,
     "history": [
-      {
-        "date": "2026-11-06",
-        "realized_pl": 0.0,
-        "trades": 0
-      },
       {
         "date": "2026-11-09",
         "realized_pl": 0.0,
@@ -168,6 +163,11 @@
         "date": "2026-12-21",
         "realized_pl": 0.0,
         "trades": 0
+      },
+      {
+        "date": "2026-12-22",
+        "realized_pl": 0.0,
+        "trades": 0
       }
     ]
   },
@@ -180,76 +180,66 @@
       "CLSK",
       "RIOT",
       "BITX",
-      "COIN",
       "TECL",
+      "FNGU",
       "AMD",
       "TQQQ",
-      "FNGU"
+      "COIN"
     ],
     "blacklisted": [],
     "performance": {
       "TSLL": {
-        "atr_pct": 0.0897,
-        "avg_vol": 3133002
+        "atr_pct": 0.0876,
+        "avg_vol": 3164505
       },
       "SOXL": {
-        "atr_pct": 0.1613,
-        "avg_vol": 2621609
+        "atr_pct": 0.151,
+        "avg_vol": 2463207
       },
       "MARA": {
-        "atr_pct": 0.1218,
-        "avg_vol": 1734199
+        "atr_pct": 0.1063,
+        "avg_vol": 1690009
       },
       "NVDL": {
-        "atr_pct": 0.1132,
-        "avg_vol": 1183223
+        "atr_pct": 0.1069,
+        "avg_vol": 1148234
       },
       "CLSK": {
-        "atr_pct": 0.1097,
-        "avg_vol": 1084436
+        "atr_pct": 0.1006,
+        "avg_vol": 1021643
       },
       "RIOT": {
-        "atr_pct": 0.0774,
-        "avg_vol": 1022241
+        "atr_pct": 0.0736,
+        "avg_vol": 980529
       },
       "BITX": {
-        "atr_pct": 0.1363,
-        "avg_vol": 506781
-      },
-      "COIN": {
-        "atr_pct": 0.0724,
-        "avg_vol": 354567
+        "atr_pct": 0.0995,
+        "avg_vol": 542613
       },
       "TECL": {
-        "atr_pct": 0.1055,
-        "avg_vol": 19498
-      },
-      "AMD": {
-        "atr_pct": 0.0696,
-        "avg_vol": 661172
-      },
-      "TQQQ": {
-        "atr_pct": 0.0676,
-        "avg_vol": 1406792
+        "atr_pct": 0.099,
+        "avg_vol": 18627
       },
       "FNGU": {
-        "atr_pct": 0.0672,
-        "avg_vol": 105911
+        "atr_pct": 0.0658,
+        "avg_vol": 109617
+      },
+      "AMD": {
+        "atr_pct": 0.0654,
+        "avg_vol": 626511
+      },
+      "TQQQ": {
+        "atr_pct": 0.0648,
+        "avg_vol": 1347482
+      },
+      "COIN": {
+        "atr_pct": 0.0625,
+        "avg_vol": 311537
       }
     }
   },
   "gemini_memory": {
     "last_queries": [
-      {
-        "time": "2026-10-06T18:45:10.106740+00:00",
-        "label": "periodic_update",
-        "reply": "CONTEXT: With zero open positions heading into the final hour of trading, late-session momentum and closing imbalances will dictate high-beta equity flows. The crypto-heavy and leveraged tech watchlist presents elevated volatility suitable only for fast intraday plays.\n\nADVICE: Limit activity to hig"
-      },
-      {
-        "time": "2026-10-07T19:11:19.334645+00:00",
-        "label": "watchlist_add",
-        "reply": "NVDA, COIN, SOXL"
-      },
       {
         "time": "2026-10-08T19:07:46.197797+00:00",
         "label": "periodic_update",
@@ -289,11 +279,28 @@
         "time": "2026-12-10T03:53:44.360616+00:00",
         "label": "watchlist_add",
         "reply": "MSTR, COIN, NVDA"
+      },
+      {
+        "time": "2026-12-23T19:26:44.951662+00:00",
+        "label": "watchlist_add",
+        "reply": "TSLA,NVDA,PLTR"
+      },
+      {
+        "time": "2026-12-23T19:27:24.171470+00:00",
+        "label": "greenlight CLSK",
+        "reply": "REJECT Crypto proxies face fragmenting afternoon liquidity and late-session volatility under a strict flat mandate, making a new long entry at this hour highly disadvantageous."
       }
     ],
     "market_context_summary": "Heading into the Friday afternoon session, liquidity is fragmenting as high-beta momentum across crypto and leveraged tech proxies yields to choppy, low-probability consolidation. The shrinking trading window offers insufficient runway for fresh intraday setups to overcome closing cross volatility.",
     "strategic_recommendation": "Stay completely flat and preserve capital, avoiding any new entries into the weekend.",
-    "sentiment_history": []
+    "sentiment_history": [
+      {
+        "time": "2026-12-23T19:27:24.171561+00:00",
+        "symbol": "CLSK",
+        "verdict": "REJECT",
+        "note": "REJECT Crypto proxies face fragmenting afternoon liquidity and late-session volatility under a strict flat mandate, making a new long entry at this ho"
+      }
+    ]
   },
   "errors": [
     {
