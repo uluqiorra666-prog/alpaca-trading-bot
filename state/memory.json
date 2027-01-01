@@ -1,29 +1,24 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T01:28:50.293337+00:00",
+  "last_updated": "2027-01-01T20:40:07.999433+00:00",
   "account": {
     "equity_at_open": 98933.72
   },
   "session": {
-    "date": "2026-12-31",
-    "run_count_today": 2,
+    "date": "2027-01-01",
+    "run_count_today": 1,
     "gemini_failures_today": 2,
     "gemini_fallback_active": false,
     "consecutive_errors": 0,
     "trades_today": 0,
     "trading_paused_until": null,
-    "last_run": "2027-01-01T01:28:50.293326+00:00",
-    "watchlist_built_date": "2026-12-31"
+    "last_run": "2027-01-01T20:40:07.999420+00:00",
+    "watchlist_built_date": "2027-01-01"
   },
   "position": null,
   "daily_stats": {
     "realized_pl": 0.0,
     "history": [
-      {
-        "date": "2026-11-17",
-        "realized_pl": 0.0,
-        "trades": 0
-      },
       {
         "date": "2026-11-18",
         "realized_pl": 0.0,
@@ -168,6 +163,11 @@
         "date": "2026-12-30",
         "realized_pl": 0.0,
         "trades": 0
+      },
+      {
+        "date": "2026-12-31",
+        "realized_pl": 0.0,
+        "trades": 0
       }
     ]
   },
@@ -189,52 +189,52 @@
     "blacklisted": [],
     "performance": {
       "SOXL": {
-        "atr_pct": 0.1424,
-        "avg_vol": 2128619
+        "atr_pct": 0.1426,
+        "avg_vol": 2177927
       },
       "MARA": {
-        "atr_pct": 0.09,
-        "avg_vol": 1287837
+        "atr_pct": 0.0901,
+        "avg_vol": 1321106
       },
       "NVDL": {
-        "atr_pct": 0.0902,
-        "avg_vol": 1151495
+        "atr_pct": 0.0906,
+        "avg_vol": 1176953
       },
       "CLSK": {
-        "atr_pct": 0.0959,
-        "avg_vol": 983701
+        "atr_pct": 0.0961,
+        "avg_vol": 996135
       },
       "BITX": {
-        "atr_pct": 0.071,
-        "avg_vol": 591629
+        "atr_pct": 0.0711,
+        "avg_vol": 598084
       },
       "TECL": {
-        "atr_pct": 0.0666,
-        "avg_vol": 15664
+        "atr_pct": 0.0659,
+        "avg_vol": 15929
       },
       "RIOT": {
-        "atr_pct": 0.0634,
-        "avg_vol": 805993
+        "atr_pct": 0.0639,
+        "avg_vol": 814584
       },
       "FNGU": {
-        "atr_pct": 0.063,
-        "avg_vol": 115167
+        "atr_pct": 0.0632,
+        "avg_vol": 116732
       },
       "TSLL": {
-        "atr_pct": 0.0605,
-        "avg_vol": 3001057
+        "atr_pct": 0.0613,
+        "avg_vol": 3054571
       },
       "TQQQ": {
-        "atr_pct": 0.0585,
-        "avg_vol": 941531
+        "atr_pct": 0.0586,
+        "avg_vol": 952244
       },
       "LABU": {
-        "atr_pct": 0.0569,
-        "avg_vol": 4048
+        "atr_pct": 0.0571,
+        "avg_vol": 4067
       },
       "AMD": {
         "atr_pct": 0.0549,
-        "avg_vol": 492512
+        "avg_vol": 496319
       }
     }
   },
